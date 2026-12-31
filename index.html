@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Muhammed Hashim P — Creative Designer, Photographer & Video Editor</title>
   <link rel="stylesheet" href="./style.css">
-  <!-- Three.js Library via CDN -->
+  <!-- Three.js Library -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 </head>
 <body class="night-theme">
   <!-- Cinematic Film Grain Overlay -->
   <div class="film-grain"></div>
   
-  <!-- WebGL Background Canvas -->
+  <!-- WebGL Canvas -->
   <canvas id="webgl-canvas"></canvas>
 
   <div id="scroll-container">
@@ -20,6 +20,11 @@
     <!-- Navigation Header -->
     <header class="site-header">
       <div class="logo-pill">MUHAMMED HASHIM P</div>
+      <button class="hamburger" aria-label="Toggle Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
       <nav class="nav-links">
         <a href="#hero" class="nav-link active">Home</a>
         <a href="#work" class="nav-link">Work</a>
@@ -29,23 +34,23 @@
       </nav>
     </header>
 
-    <!-- SECTION 1: HERO (Hero Image & Glowing Typography) -->
+    <!-- SECTION 1: HERO -->
     <section id="hero" class="view-section hero-section">
       <div class="hero-bg-glow"></div>
       
-      <!-- Typography Background (Layered behind the portrait) -->
+      <!-- Responsive Layered Typography -->
       <div class="hero-type-bg">
         <span class="bg-word left-word">CREATIVE</span>
         <span class="bg-word right-word">DESIGNER</span>
       </div>
 
-      <!-- Your Portrait Photo (id-50e4-5-image.png) -->
+      <!-- Centered Portrait Cutout (id-50e4-5-image.png) -->
       <div class="portrait-container">
         <img src="id-50e4-5-image.png" alt="Muhammed Hashim P" class="hero-portrait">
         <div class="rim-glow"></div>
       </div>
 
-      <!-- Hero Text Overlay (Foreground) -->
+      <!-- Overlay Content -->
       <div class="hero-overlay-content">
         <div class="hero-title-box">
           <span class="role-tag">PHOTOGRAPHER & VIDEO EDITOR</span>
@@ -68,6 +73,11 @@
           <button class="filter-btn" data-filter="design">Graphic Design <span>(2)</span></button>
         </div>
 
+        <!-- Interactive 3D Carousel Viewport Boundary -->
+        <div class="carousel-viewport" id="carousel-area">
+          <div class="carousel-hint">Swipe or Drag to Rotate Drum</div>
+        </div>
+
         <div class="project-info">
           <div class="project-counter" id="proj-counter">01 / 10</div>
           <h2 class="project-title" id="proj-title">HILALIA</h2>
@@ -75,7 +85,6 @@
         </div>
 
         <div class="portfolio-controls">
-          <div class="control-tip">Drag, scroll, or use arrow keys</div>
           <div class="progress-rail">
             <div class="rail-track"></div>
             <div class="rail-thumb" id="progress-thumb" style="width: 10%;"></div>
@@ -105,7 +114,7 @@
                 <div class="mockup-content hilalia-preview">
                   <div class="preview-brand-logo">HILALIA</div>
                   <p class="preview-brand-tag">THE ESSENCE OF THE MOON</p>
-                  <div class="preview-bottle-render"></div>
+                  <div class="preview-decor-circle"></div>
                 </div>
               </div>
             </div>
@@ -133,7 +142,7 @@
                 <div class="mockup-content onescoope-preview">
                   <div class="preview-brand-logo">ONE SCOOPE</div>
                   <p class="preview-brand-tag">IT STARTS WITH ONE.</p>
-                  <div class="preview-product-render"></div>
+                  <div class="preview-decor-bar"></div>
                 </div>
               </div>
             </div>
@@ -210,7 +219,6 @@
         <div class="postcard">
           <div class="postcard-stripes"></div>
           <form action="https://api.web3forms.com/submit" method="POST" class="postcard-content">
-            <!-- Put your Web3Forms token here for live emails -->
             <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
             
             <div class="postcard-left">

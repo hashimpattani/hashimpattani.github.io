@@ -59,7 +59,7 @@ html, body {
 .view-section {
   position: relative;
   width: 100vw;
-  min-height: 100vh;
+  min-height: 100dvh;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -78,8 +78,9 @@ html, body {
   align-items: center;
   padding: 20px 32px;
   z-index: 100;
-  background: linear-gradient(180deg, rgba(20, 18, 16, 0.8) 0%, rgba(20, 18, 16, 0) 100%);
-  backdrop-filter: blur(4px);
+  background: linear-gradient(180deg, rgba(20, 18, 16, 0.85) 0%, rgba(20, 18, 16, 0) 100%);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
 }
 
 .logo-pill {
@@ -89,9 +90,10 @@ html, body {
   font-weight: 600;
   font-size: 13px;
   letter-spacing: 0.05em;
-  background: rgba(20, 18, 16, 0.6);
+  background: rgba(20, 18, 16, 0.7);
   backdrop-filter: blur(8px);
   z-index: 101;
+  white-space: nowrap;
 }
 
 /* Hamburger Trigger Button */
@@ -99,7 +101,7 @@ html, body {
   display: none;
   flex-direction: column;
   justify-content: space-between;
-  width: 24px;
+  width: 26px;
   height: 18px;
   background: transparent;
   border: none;
@@ -134,7 +136,7 @@ html, body {
   color: var(--color-amber);
 }
 
-/* Responsive Mobile Navigation Drawer */
+/* Mobile Nav Drawer */
 @media (max-width: 768px) {
   .site-header {
     padding: 16px 20px;
@@ -149,7 +151,6 @@ html, body {
     display: flex;
   }
 
-  /* Hamburger Active Animation */
   .hamburger.active span:nth-child(1) {
     transform: translateY(8px) rotate(45deg);
     background-color: var(--color-amber);
@@ -166,11 +167,12 @@ html, body {
     position: fixed;
     top: 0;
     right: -100%;
-    width: 80%;
-    max-width: 320px;
-    height: 100vh;
+    width: 75%;
+    max-width: 300px;
+    height: 100dvh;
     background: rgba(20, 18, 16, 0.96);
     backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
     border-left: 1px solid rgba(255, 255, 255, 0.1);
     flex-direction: column;
     justify-content: center;
@@ -200,7 +202,7 @@ html, body {
 .hero-section {
   position: relative;
   overflow: hidden;
-  height: 100vh;
+  height: 100dvh;
   display: flex;
   align-items: flex-end;
   justify-content: center;
@@ -219,7 +221,7 @@ html, body {
   pointer-events: none;
 }
 
-/* Background Typography - Fixed Cutoff & Responsiveness */
+/* Background Typography (Responsive & stacked on mobile) */
 .hero-type-bg {
   position: absolute;
   top: 40%;
@@ -229,7 +231,7 @@ html, body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0 4vw;
+  padding: 0 5vw;
   pointer-events: none;
   z-index: 1;
 }
@@ -244,7 +246,6 @@ html, body {
   white-space: nowrap;
 }
 
-/* Mobile Stacked Text to Prevent Overflow */
 @media (max-width: 768px) {
   .hero-type-bg {
     flex-direction: column;
@@ -256,7 +257,7 @@ html, body {
   }
 
   .bg-word {
-    font-size: clamp(38px, 12vw, 68px);
+    font-size: clamp(36px, 12vw, 68px);
     display: block;
     line-height: 0.95;
     text-shadow: 0 0 25px rgba(255, 195, 107, 0.4);
@@ -288,13 +289,7 @@ html, body {
 @media (max-width: 768px) {
   .portrait-container {
     height: 56vh;
-    bottom: 15vh;
-  }
-}
-
-@media (max-height: 650px) {
-  .portrait-container {
-    height: 50vh;
+    bottom: 14vh;
   }
 }
 
@@ -372,7 +367,7 @@ html, body {
   }
 }
 
-/* Work UI (3D Drum Carousel Viewport) */
+/* Work Section (3D Drum Carousel Viewport) */
 .portfolio-ui {
   width: 100%;
   max-width: 1100px;
@@ -380,8 +375,8 @@ html, body {
   flex-direction: column;
   justify-content: space-between;
   height: auto;
-  min-height: 75vh;
-  gap: 32px;
+  min-height: 80vh;
+  gap: 16px;
 }
 
 .filter-bar {
@@ -389,6 +384,7 @@ html, body {
   justify-content: center;
   gap: 8px;
   flex-wrap: wrap;
+  z-index: 10;
 }
 
 .filter-btn {
@@ -415,9 +411,39 @@ html, body {
   font-weight: 600;
 }
 
+/* Carousel Interactive Viewport Bounds */
+.carousel-viewport {
+  width: 100%;
+  height: 420px;
+  position: relative;
+  touch-action: pan-y;
+  cursor: grab;
+  z-index: 5;
+}
+
+.carousel-viewport:active {
+  cursor: grabbing;
+}
+
+.carousel-hint {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: rgba(255, 255, 255, 0.35);
+  pointer-events: none;
+  background: rgba(20, 18, 16, 0.6);
+  padding: 4px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
 .project-info {
   text-align: center;
-  padding: 16px 0;
+  padding: 8px 0;
+  min-height: 100px;
 }
 
 .project-counter {
@@ -428,10 +454,10 @@ html, body {
 }
 
 .project-title {
-  font-size: clamp(26px, 4.5vw, 44px);
+  font-size: clamp(24px, 4.5vw, 42px);
   font-weight: 700;
   letter-spacing: -0.02em;
-  margin-top: 6px;
+  margin-top: 4px;
 }
 
 .project-subtitle {
@@ -444,19 +470,13 @@ html, body {
   text-align: center;
 }
 
-.control-tip {
-  font-size: 11px;
-  letter-spacing: 0.1em;
-  opacity: 0.45;
-  margin-bottom: 12px;
-}
-
 .progress-rail {
-  width: 140px;
-  height: 2px;
+  width: 160px;
+  height: 3px;
   background: rgba(255, 255, 255, 0.15);
   margin: 0 auto;
   position: relative;
+  border-radius: 2px;
 }
 
 .rail-thumb {
@@ -466,6 +486,7 @@ html, body {
   height: 100%;
   background: var(--color-amber);
   transition: width 0.3s ease-out;
+  border-radius: 2px;
 }
 
 /* Websites Section */
@@ -558,6 +579,8 @@ html, body {
   justify-content: center;
   align-items: center;
   padding: 16px;
+  position: relative;
+  overflow: hidden;
 }
 
 .hilalia-preview { background-color: #4A0A21; }
@@ -568,12 +591,36 @@ html, body {
   font-weight: 700;
   letter-spacing: 0.1em;
   margin-bottom: 4px;
+  position: relative;
+  z-index: 2;
 }
 
 .preview-brand-tag {
   font-size: 8px;
   letter-spacing: 0.15em;
   opacity: 0.7;
+  position: relative;
+  z-index: 2;
+}
+
+.preview-decor-circle {
+  position: absolute;
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  border: 1px dashed rgba(255, 195, 107, 0.2);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.preview-decor-bar {
+  position: absolute;
+  width: 140px;
+  height: 6px;
+  background: linear-gradient(90deg, #C4F542, #603CFF);
+  bottom: 20px;
+  border-radius: 3px;
 }
 
 .web-details {
@@ -627,7 +674,7 @@ html, body {
 
 .paper-panel {
   width: 45%;
-  min-height: 100vh;
+  min-height: 100dvh;
   background: var(--color-paper);
   color: var(--color-ink);
   padding: 80px 40px;
