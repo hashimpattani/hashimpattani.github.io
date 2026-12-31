@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammed Hashim P — Creative Designer, Photographer & Video Editor</title>
+  <link rel="stylesheet" href="./style.css">
+  <!-- Three.js Library via CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body class="night-theme">
+  <!-- Cinematic Film Grain Overlay -->
+  <div class="film-grain"></div>
+  
+  <!-- WebGL Background Canvas -->
+  <canvas id="webgl-canvas"></canvas>
+
+  <div id="scroll-container">
+    
+    <!-- Navigation Header -->
+    <header class="site-header">
+      <div class="logo-pill">MUHAMMED HASHIM P</div>
+      <nav class="nav-links">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#websites" class="nav-link">Websites</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </header>
+
+    <!-- SECTION 1: HERO (Hero Image & Glowing Typography) -->
+    <section id="hero" class="view-section hero-section">
+      <div class="hero-bg-glow"></div>
+      
+      <!-- Typography Background (Layered behind the portrait) -->
+      <div class="hero-type-bg">
+        <span class="bg-word left-word">CREATIVE</span>
+        <span class="bg-word right-word">DESIGNER</span>
+      </div>
+
+      <!-- Your Portrait Photo (id-50e4-5-image.png) -->
+      <div class="portrait-container">
+        <img src="id-50e4-5-image.png" alt="Muhammed Hashim P" class="hero-portrait">
+        <div class="rim-glow"></div>
+      </div>
+
+      <!-- Hero Text Overlay (Foreground) -->
+      <div class="hero-overlay-content">
+        <div class="hero-title-box">
+          <span class="role-tag">PHOTOGRAPHER & VIDEO EDITOR</span>
+          <p class="tagline">I craft bold visuals, cinematic videos and memorable brands.</p>
+        </div>
+        <div class="scroll-cue">
+          <span>SCROLL TO EXPLORE</span>
+          <div class="arrow-down">↓</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: 3D DRUM CAROUSEL (WORK) -->
+    <section id="work" class="view-section">
+      <div class="portfolio-ui">
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">All Projects <span>(10)</span></button>
+          <button class="filter-btn" data-filter="branding">Brand Identity <span>(5)</span></button>
+          <button class="filter-btn" data-filter="websites">Websites <span>(3)</span></button>
+          <button class="filter-btn" data-filter="design">Graphic Design <span>(2)</span></button>
+        </div>
+
+        <div class="project-info">
+          <div class="project-counter" id="proj-counter">01 / 10</div>
+          <h2 class="project-title" id="proj-title">HILALIA</h2>
+          <p class="project-subtitle" id="proj-subtitle">Luxury Fragrance Brand Identity & Packaging</p>
+        </div>
+
+        <div class="portfolio-controls">
+          <div class="control-tip">Drag, scroll, or use arrow keys</div>
+          <div class="progress-rail">
+            <div class="rail-track"></div>
+            <div class="rail-thumb" id="progress-thumb" style="width: 10%;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: WEBSITES & WEB EXPERIENCES -->
+    <section id="websites" class="view-section">
+      <div class="web-section-container">
+        <div class="section-heading-box">
+          <span class="label-num">(02) WEBSITES & WEB EXPERIENCES</span>
+          <h2 class="section-title">Interactive Brand Websites</h2>
+          <p class="section-desc">Creating immersive digital experiences from brand identity to web implementation</p>
+        </div>
+
+        <div class="web-cards-grid">
+          <!-- Card 1: HILALIA -->
+          <div class="web-card">
+            <div class="web-preview-container">
+              <div class="browser-mockup">
+                <div class="browser-bar">
+                  <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                  <span class="url-bar">hashimpattani.github.io/hilalia</span>
+                </div>
+                <div class="mockup-content hilalia-preview">
+                  <div class="preview-brand-logo">HILALIA</div>
+                  <p class="preview-brand-tag">THE ESSENCE OF THE MOON</p>
+                  <div class="preview-bottle-render"></div>
+                </div>
+              </div>
+            </div>
+            <div class="web-details">
+              <h3>HILALIA — Luxury Fragrance House</h3>
+              <span class="web-badge">BRAND IDENTITY & WEB EXPERIENCE</span>
+              <p>A luxury digital flagship crafted for HILALIA, showcasing moonlit elegance, sensory storytelling, and artisanal fragrance collections.</p>
+              <div class="tags-row">
+                <span>UX/UI Design</span>
+                <span>Brand System</span>
+                <span>Interactive Layouts</span>
+              </div>
+              <a href="https://hashimpattani.github.io/hilalia/" target="_blank" class="live-web-btn">VISIT LIVE WEBSITE →</a>
+            </div>
+          </div>
+
+          <!-- Card 2: ONE SCOOPE -->
+          <div class="web-card">
+            <div class="web-preview-container">
+              <div class="browser-mockup">
+                <div class="browser-bar">
+                  <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                  <span class="url-bar">hashimpattani.github.io/one-scoope</span>
+                </div>
+                <div class="mockup-content onescoope-preview">
+                  <div class="preview-brand-logo">ONE SCOOPE</div>
+                  <p class="preview-brand-tag">IT STARTS WITH ONE.</p>
+                  <div class="preview-product-render"></div>
+                </div>
+              </div>
+            </div>
+            <div class="web-details">
+              <h3>ONE SCOOPE — Modern Sports Nutrition</h3>
+              <span class="web-badge">E-COMMERCE & BRAND EXPERIENCE</span>
+              <p>An energetic, performance-driven web experience for ONE SCOOPE sports nutrition, combining bold typography with frictionless product storytelling.</p>
+              <div class="tags-row">
+                <span>E-Commerce UX</span>
+                <span>Visual Identity</span>
+                <span>Web Architecture</span>
+              </div>
+              <a href="https://hashimpattani.github.io/one-scoope/" target="_blank" class="live-web-btn">VISIT LIVE WEBSITE →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: ABOUT -->
+    <section id="about" class="view-section split-view">
+      <div class="paper-panel">
+        <div class="about-content">
+          <span class="label-num">(03) PROFILE</span>
+          <h2 class="ink-title">I craft bold visuals, cinematic videos and memorable brands.</h2>
+          <p class="ink-body">
+            Based in Cherpulassery, Palakkad, Kerala, India. I combine brand identity design, cinematography, and modern web architecture to build cohesive digital experiences.
+          </p>
+          
+          <div class="stats-grid">
+            <div class="stat-box"><strong>1 Year</strong> Experience</div>
+            <div class="stat-box"><strong>10</strong> Completed Projects</div>
+            <div class="stat-box"><strong>6</strong> Core Tools</div>
+            <div class="stat-box"><strong>India</strong> Base</div>
+          </div>
+
+          <span class="label-num">(04) TOOLS & SKILLS</span>
+          <div class="services-list">
+            <div class="service-tag">Photoshop</div>
+            <div class="service-tag">Illustrator</div>
+            <div class="service-tag">Premiere Pro</div>
+            <div class="service-tag">After Effects</div>
+            <div class="service-tag">CapCut</div>
+            <div class="service-tag">Canva</div>
+          </div>
+
+          <span class="label-num" style="display:block; margin-top:24px;">(05) CORE SPECIALIZATION</span>
+          <div class="services-list">
+            <div class="service-tag">Brand Identity & Guidelines</div>
+            <div class="service-tag">Cinematic Video Editing</div>
+            <div class="service-tag">Photography & Grading</div>
+            <div class="service-tag">Web Design & Deployment</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: CONTACT -->
+    <section id="contact" class="view-section">
+      <div class="contact-container">
+        <div class="contact-info">
+          <span class="label-num">(CONTACT)</span>
+          <h2 class="ink-title">Send me a postcard</h2>
+          <p class="ink-body">Let's build your brand, identity system, or visual project. I usually reply within 24 hours.</p>
+          <div class="direct-links">
+            <a href="mailto:mail-hashimpattani@gmail.com" class="contact-link">mail-hashimpattani@gmail.com</a>
+            <a href="tel:+918593091467" class="contact-link">+91 8593091467</a>
+            <a href="https://www.instagram.com/hashi______mm?igsh=MWQ1MDBzN3MwMnBmMg==" target="_blank" class="contact-link">Instagram →</a>
+            <a href="https://www.linkedin.com/in/muhammed-hashim-70833a344?trk=contact-info" target="_blank" class="contact-link">LinkedIn →</a>
+          </div>
+        </div>
+
+        <!-- Tactile Vintage Postcard Form -->
+        <div class="postcard">
+          <div class="postcard-stripes"></div>
+          <form action="https://api.web3forms.com/submit" method="POST" class="postcard-content">
+            <!-- Put your Web3Forms token here for live emails -->
+            <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+            
+            <div class="postcard-left">
+              <h3>Hi Hashim,</h3>
+              <textarea name="message" placeholder="Tell me about your brand, website, or creative inquiry..." required></textarea>
+              <div class="interest-chips">
+                <span class="chip active" data-value="Brand Identity">Brand Identity</span>
+                <span class="chip" data-value="Websites">Websites</span>
+                <span class="chip" data-value="Graphic Design">Graphic Design</span>
+                <input type="hidden" name="project_type" id="project-type-input" value="Brand Identity">
+              </div>
+            </div>
+            <div class="postcard-right">
+              <div class="stamp-box">
+                <div class="stamp-perforation"></div>
+                <div class="stamp-inner">
+                  <span>INDIA</span>
+                  <span>2027</span>
+                </div>
+              </div>
+              <div class="postmark">
+                <span>CHERPULASSERY</span>
+                <span class="live-time">KERALA • INDIA</span>
+              </div>
+              <div class="address-lines">
+                <input type="text" name="name" placeholder="Your Name" required />
+                <input type="email" name="email" placeholder="Your Email" required />
+                <div class="to-line">TO: Muhammed Hashim P</div>
+                <div class="to-line sub">Pattani House, Kacherikunnu, Cherpulassery, Kerala, India</div>
+              </div>
+              <button type="submit" class="send-btn">Send postcard</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </div>
+  <script src="./main.js"></script>
+</body>
+</html>
