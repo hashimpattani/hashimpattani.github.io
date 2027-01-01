@@ -1,380 +1,114 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Muhammed Hashim P — Creative Designer, Photographer & Video Editor based in Cherpulassery, Kerala, India." />
-  <title>Muhammed Hashim P — Creative Designer, Photographer &amp; Video Editor</title>
-
-  <!-- Fonts matching the cinematic warm lamp-lit aesthetic -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Caveat:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-
-  <link rel="stylesheet" href="./style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muhammed Hashim P | Creative Designer</title>
+<meta name="description" content="Muhammed Hashim P, creative designer, photographer and video editor in Cherpulassery, Kerala, India.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Caveat:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Subtle Analog Film Grain -->
-  <div class="film-grain" aria-hidden="true"></div>
+<div class="intro" id="intro" aria-hidden="true"></div>
 
-  <!-- Top Navigation Bar -->
-  <header class="site-header" id="site-header">
-    <div class="nav-shell">
-      <a href="#home" class="brand-logo" aria-label="Muhammed Hashim P — Home">MUHAMMED HASHIM P</a>
+<header>
+  <a class="logo" href="#home">MUHAMMED HASHIM P</a>
+  <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  <nav id="nav">
+    <a href="#home">Home</a><a href="#work">Work</a><a href="#websites">Websites</a><a href="#posters">Posters</a><a href="#about">About</a><a href="#contact">Contact</a>
+  </nav>
+</header>
 
-      <button class="hamburger" id="hamburger" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-
-      <nav class="nav-links" id="nav-menu" aria-label="Primary navigation">
-        <a href="#home" class="nav-link active" data-target="home">Home</a>
-        <a href="#work" class="nav-link" data-target="work">Work</a>
-        <a href="#websites" class="nav-link" data-target="websites">Websites</a>
-        <a href="#videos" class="nav-link" data-target="videos">Videos</a>
-        <a href="#about-contact" class="nav-link" data-target="about-contact">About</a>
-        <a href="#postcard-card" class="nav-link" data-target="postcard-card">Contact</a>
-      </nav>
-    </div>
-  </header>
-  <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
-
-  <!-- Main Cinematic Stage -->
-  <main class="stage" id="home">
-    <!-- Warm Dark Lamp-Lit Studio Room Backdrop -->
-    <div class="room-bg" aria-hidden="true">
-      <div class="wall-gradient"></div>
-      <div class="lamp-glow-left"></div>
-      <div class="lamp-glow-center"></div>
-      <div class="lamp-glow-right"></div>
-
-      <!-- Vintage Studio Tripod Lamp Silhouette (Left) -->
-      <div class="studio-lamp">
-        <div class="lamp-head">
-          <div class="lamp-bulb"></div>
-        </div>
-        <div class="lamp-cone"></div>
-        <div class="lamp-stand"></div>
-        <div class="lamp-leg leg-l"></div>
-        <div class="lamp-leg leg-r"></div>
-      </div>
-
-      <!-- Subtle Studio Desk Silhouette -->
-      <div class="studio-desk">
-        <div class="desk-top"></div>
-        <div class="desk-cam"></div>
-      </div>
-
-      <!-- Soft Vignette -->
-      <div class="vignette"></div>
-    </div>
-
-    <!-- Ambient Warm Amber Particle Canvas -->
-    <canvas id="dust-canvas" aria-hidden="true"></canvas>
-
-    <!-- Glowing Amber Display Typography (Framed on either side of face) -->
-    <div class="hero-backdrop-type" aria-hidden="true">
-      <span class="display-word word-left">CREATIVE</span>
-      <span class="display-gap"></span>
-      <span class="display-word word-right">DESIGNER</span>
-    </div>
-
-    <!-- Centered Full-Body Portrait -->
-    <div class="portrait-layer" aria-hidden="true">
-      <img
-        src="id-50e4-5-image.png"
-        alt="Muhammed Hashim P — Creative Designer"
-        class="hero-portrait"
-        id="hero-portrait"
-        decoding="async"
-      />
-      <div class="portrait-bottom-fade"></div>
-    </div>
-
-    <!-- Foreground Interactive Bento Stage -->
-    <div class="stage-grid">
-      <!-- LEFT COLUMN: 02 Work 3D Drum Carousel + Hero Tagline -->
-      <div class="col-left">
-        <!-- 02 WORK — 3D DRUM CAROUSEL -->
-        <section class="glass-panel panel-work" id="work" aria-label="Selected Work 3D Carousel">
-          <div class="panel-header">
-            <div class="panel-label">
-              <span class="panel-num">02</span>
-              <span>WORK &mdash; 3D DRUM CAROUSEL</span>
-            </div>
-            <div class="drum-nav-mini">
-              <button type="button" class="mini-arrow" id="drum-prev" aria-label="Previous project">&#8249;</button>
-              <button type="button" class="mini-arrow" id="drum-next" aria-label="Next project">&#8250;</button>
-            </div>
-          </div>
-
-          <!-- Interactive 3D Cylinder Viewport -->
-          <div class="drum-viewport" id="drum-viewport" tabindex="0" role="region" aria-label="Interactive 10-project 3D carousel. Drag, swipe, or use left and right arrow keys.">
-            <div class="drum-ring" id="drum-ring"></div>
-          </div>
-
-          <div class="drum-meta">
-            <div class="drum-counter" id="proj-counter">01 / 10</div>
-            <div class="drum-active-info">
-              <strong id="proj-title">HILALIA</strong>
-              <span id="proj-subtitle">Luxury Fragrance Identity &amp; Packaging</span>
-            </div>
-          </div>
-
-          <div class="filter-bar" role="tablist" aria-label="Filter projects">
-            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (10)</button>
-            <button type="button" class="filter-btn" data-filter="branding" role="tab" aria-selected="false">Branding (4)</button>
-            <button type="button" class="filter-btn" data-filter="videos" role="tab" aria-selected="false">Videos (3)</button>
-            <button type="button" class="filter-btn" data-filter="websites" role="tab" aria-selected="false">Websites (2)</button>
-            <button type="button" class="filter-btn" data-filter="design" role="tab" aria-selected="false">Design (1)</button>
-          </div>
-        </section>
-
-        <!-- Hero Role, Tagline & Scroll Cue -->
-        <div class="hero-caption">
-          <p class="role-label">PHOTOGRAPHER &amp; VIDEO EDITOR</p>
-          <p class="hero-tagline">I craft bold visuals, cinematic videos and memorable brands.</p>
-          <a href="#work" class="scroll-cue" data-target="work">
-            <span>SCROLL TO EXPLORE</span>
-            <span class="cue-arrow" aria-hidden="true">&darr;</span>
-          </a>
-        </div>
-      </div>
-
-      <!-- CENTER SPACER: Keeps Muhammed Hashim P's Face & Torso Open -->
-      <div class="col-center-spacer" aria-hidden="true"></div>
-
-      <!-- RIGHT COLUMN: Websites + Videos + About & Contact Postcard -->
-      <div class="col-right">
-        <!-- Upper Right Split Row: 03 Websites + 04 Videos -->
-        <div class="right-top-row">
-          <!-- 03 WEBSITES -->
-          <section class="glass-panel panel-websites" id="websites" aria-label="Live Websites">
-            <div class="panel-header">
-              <div class="panel-label">
-                <span class="panel-num">03</span>
-                <span>WEBSITES</span>
-              </div>
-              <span class="live-dot-badge">LIVE</span>
-            </div>
-
-            <div class="site-list">
-              <!-- HILALIA -->
-              <article class="site-mini-card">
-                <div class="laptop-thumb hilalia-thumb" aria-hidden="true">
-                  <div class="laptop-screen">
-                    <svg class="mini-mark" viewBox="0 0 64 64" fill="none">
-                      <path d="M44 10A22 22 0 1 0 54 44A18 18 0 1 1 44 10Z" fill="#E2CFB6" />
-                      <rect x="31" y="21" width="6" height="4" rx="1" transform="rotate(35 31 21)" fill="#4A0A21" />
-                      <circle cx="29" cy="34" r="9" fill="#4A0A21" />
-                    </svg>
-                    <span class="thumb-name">HILALIA</span>
-                  </div>
-                  <div class="laptop-base"></div>
-                </div>
-                <div class="site-mini-info">
-                  <h3>HILALIA &mdash; Luxury Fragrance</h3>
-                  <p>Brand Identity &amp; Web Flagship</p>
-                  <a href="https://hashimpattani.github.io/hilalia/" target="_blank" rel="noopener noreferrer" class="gold-mini-btn">
-                    VISIT LIVE SITE &rarr;
-                  </a>
-                </div>
-              </article>
-
-              <!-- ONE SCOOPE -->
-              <article class="site-mini-card">
-                <div class="laptop-thumb onescoope-thumb" aria-hidden="true">
-                  <div class="laptop-screen">
-                    <svg class="mini-mark" viewBox="0 0 64 64" fill="none">
-                      <path d="M18 16H38V44L22 39C19.5 38 18 36 18 33V16Z" fill="#C4F542" />
-                      <rect x="32" y="42" width="6" height="12" rx="3" fill="#C4F542" />
-                    </svg>
-                    <span class="thumb-name">ONE SCOOPE</span>
-                  </div>
-                  <div class="laptop-base"></div>
-                </div>
-                <div class="site-mini-info">
-                  <h3>ONE SCOOPE &mdash; Nutrition</h3>
-                  <p>E-Commerce &amp; Brand Experience</p>
-                  <a href="https://hashimpattani.github.io/one-scoope/" target="_blank" rel="noopener noreferrer" class="gold-mini-btn">
-                    VISIT LIVE SITE &rarr;
-                  </a>
-                </div>
-              </article>
-            </div>
-          </section>
-
-          <!-- 04 VIDEOS -->
-          <section class="glass-panel panel-videos" id="videos" aria-label="Featured Videos and Showreel">
-            <div class="panel-header">
-              <div class="panel-label">
-                <span class="panel-num">04</span>
-                <span>VIDEOS</span>
-              </div>
-              <span class="panel-sub-badge">REEL</span>
-            </div>
-
-            <!-- Showreel Player Preview -->
-            <button type="button" class="showreel-banner" data-video-id="showreel" aria-label="Play 2026-2027 Showreel">
-              <div class="reel-overlay">
-                <span class="reel-title">2026&ndash;2027 SHOWREEL &bull; 02:14</span>
-                <span class="play-circle" aria-hidden="true">&#9654;</span>
-                <div class="waveform" id="reel-waveform" aria-hidden="true"></div>
-              </div>
-            </button>
-
-            <!-- Mini Video Cards -->
-            <div class="video-mini-grid">
-              <button type="button" class="vid-mini-card" data-video-id="ghats">
-                <div class="vid-mini-thumb thumb-ghats">
-                  <span class="vid-badge">Doc &bull; 03:45</span>
-                  <span class="vid-mini-play" aria-hidden="true">&#9654;</span>
-                </div>
-                <span class="vid-mini-title">The Silent Ghats</span>
-              </button>
-
-              <button type="button" class="vid-mini-card" data-video-id="surf">
-                <div class="vid-mini-thumb thumb-surf">
-                  <span class="vid-badge">Film &bull; 01:20</span>
-                  <span class="vid-mini-play" aria-hidden="true">&#9654;</span>
-                </div>
-                <span class="vid-mini-title">Kerala Surf Co.</span>
-              </button>
-
-              <button type="button" class="vid-mini-card" data-video-id="monsoon">
-                <div class="vid-mini-thumb thumb-monsoon">
-                  <span class="vid-badge">Essay &bull; 02:16</span>
-                  <span class="vid-mini-play" aria-hidden="true">&#9654;</span>
-                </div>
-                <span class="vid-mini-title">Monsoon Rhythm</span>
-              </button>
-            </div>
-          </section>
-        </div>
-
-        <!-- 05 ABOUT & CONTACT POSTCARD (Bottom-Right) -->
-        <section class="glass-panel panel-about-contact" id="about-contact" aria-label="About and Contact Postcard">
-          <div class="panel-header">
-            <div class="panel-label">
-              <span class="panel-num">05</span>
-              <span>ABOUT &amp; CONTACT POSTCARD</span>
-            </div>
-          </div>
-
-          <div class="about-contact-split">
-            <!-- About Summary Column -->
-            <div class="about-mini-col">
-              <p class="stat-line"><strong>1 Year Experience</strong> &bull; <strong>10 Projects</strong></p>
-              <p class="tools-line">
-                <span class="meta-key">6 Tools:</span> Photoshop, Illustrator, Premiere Pro, After Effects, CapCut, Canva
-              </p>
-              <p class="loc-line">
-                <svg class="inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11Z" />
-                  <circle cx="12" cy="10" r="2.5" />
-                </svg>
-                Cherpulassery, Kerala, India
-              </p>
-
-              <div class="contact-links-grid">
-                <a href="mailto:hashimpattani@gmail.com" class="mini-social-link">
-                  <svg class="inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                    <rect x="3" y="5" width="18" height="14" rx="2" />
-                    <path d="m3 7 9 6 9-6" />
-                  </svg>
-                  <span>hashimpattani@gmail.com</span>
-                </a>
-                <a href="tel:+918593091467" class="mini-social-link">
-                  <svg class="inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z" />
-                  </svg>
-                  <span>+91 8593091467</span>
-                </a>
-                <a href="https://www.instagram.com/hashi______mm?igsh=MWQ1MDBzN3MwMnBmMg==" target="_blank" rel="noopener noreferrer" class="mini-social-link">
-                  <svg class="inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                    <rect x="3" y="3" width="18" height="18" rx="5" />
-                    <circle cx="12" cy="12" r="4" />
-                    <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" />
-                  </svg>
-                  <span>@hashi______mm</span>
-                </a>
-                <a href="https://www.linkedin.com/in/muhammed-hashim-70833a344?trk=contact-info" target="_blank" rel="noopener noreferrer" class="mini-social-link">
-                  <svg class="inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                    <rect x="3" y="3" width="18" height="18" rx="3" />
-                    <path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7" />
-                  </svg>
-                  <span>Muhammed Hashim</span>
-                </a>
-              </div>
-            </div>
-
-            <!-- Tactile Vintage Airmail Postcard -->
-            <div class="postcard-frame" id="postcard-card">
-              <form class="postcard-paper" id="postcard-form" action="https://api.web3forms.com/submit" method="POST">
-                <!-- Replace YOUR_ACCESS_KEY_HERE with your free key from https://web3forms.com -->
-                <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE" id="web3forms-key" />
-                <input type="hidden" name="subject" value="New Portfolio Postcard — Muhammed Hashim P" />
-                <input type="hidden" name="project_type" id="project-type-input" value="Brand Identity" />
-
-                <div class="pc-left">
-                  <span class="pc-salutation">Hi Hashim,</span>
-                  <textarea name="message" id="pc-message" placeholder="Tell me about your brand, video or website project..." required></textarea>
-                  <div class="pc-chips" role="group" aria-label="Select project type">
-                    <button type="button" class="pc-chip active" data-value="Brand Identity">Branding</button>
-                    <button type="button" class="pc-chip" data-value="Videos">Videos</button>
-                    <button type="button" class="pc-chip" data-value="Websites">Websites</button>
-                  </div>
-                </div>
-
-                <div class="pc-divider" aria-hidden="true"></div>
-
-                <div class="pc-right">
-                  <div class="pc-stamp-row">
-                    <div class="pc-postmark" aria-hidden="true">
-                      <span>CHERPULASSERY</span>
-                      <strong>KERALA</strong>
-                      <span>2027</span>
-                    </div>
-                    <div class="pc-stamp" aria-hidden="true">
-                      <span>INDIA</span>
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-                        <circle cx="12" cy="12" r="8" />
-                        <path d="M4 15c4-3 12-3 16 0" />
-                        <circle cx="16" cy="9" r="1.5" fill="currentColor" />
-                      </svg>
-                    </div>
-                  </div>
-
-                  <div class="pc-to">
-                    <strong>TO:</strong> Muhammed Hashim P<br />
-                    <span>Cherpulassery, Kerala, India</span>
-                  </div>
-
-                  <input type="text" name="name" id="pc-name" placeholder="Your name" required />
-                  <input type="email" name="email" id="pc-email" placeholder="Reply to email" required />
-
-                  <button type="submit" class="pc-send-btn" id="pc-send-btn">Send postcard</button>
-                </div>
-              </form>
-            </div>
-          </div>
-        </section>
-      </div>
-    </div>
-  </main>
-
-  <!-- Interactive Project / Video Detail Modal -->
-  <div class="modal-overlay" id="detail-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="modal-box">
-      <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
-      <div class="modal-body" id="modal-body"></div>
-    </div>
+<main>
+<section class="hero" id="home">
+  <canvas id="dust" aria-hidden="true"></canvas>
+  <h1><span class="w1">CREATIVE</span> <span class="w2">DESIGNER</span></h1>
+  <img class="me" src="https://hashimpattani.github.io/id-50e4-5-image.png" alt="Muhammed Hashim P">
+  <div class="role">
+    <h2>PHOTOGRAPHER<br>&amp; VIDEO EDITOR</h2>
+    <p>I craft bold visuals, cinematic videos and memorable brands.</p>
   </div>
+  <a class="cue" href="#work">Scroll to explore<br>↓</a>
+</section>
 
-  <!-- Toast Notification -->
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<section class="work" id="work">
+  <h2>Work</h2>
+  <div class="chips"><button data-go="0">HILALIA</button><button data-go="1">ONE SCOOPE</button></div>
+  <div class="drum" id="drum" tabindex="0" aria-label="Brand projects. Swipe or use arrow keys.">
+    <a class="card hil" href="https://hashimpattani.github.io/hilalia-brand.pdf" target="_blank" rel="noopener" data-img="hilalia-cover">
+      <span class="art">☾</span><strong>HILALIA</strong><small>Brand identity &amp; packaging</small><em>Open brand PDF</em>
+    </a>
+    <a class="card one" href="https://hashimpattani.github.io/onescoope-brand.pdf" target="_blank" rel="noopener" data-img="onescoope-cover">
+      <span class="art">1</span><strong>ONE SCOOPE</strong><small>Sports nutrition brand</small><em>Open brand PDF</em>
+    </a>
+  </div>
+  <div class="slider"><input type="range" id="range" min="0" max="1" step="0.01" value="0" aria-label="Rotate projects"><output id="count">01 / 02</output></div>
+</section>
 
-  <script src="./main.js"></script>
+<section id="websites">
+  <h2>Websites</h2>
+  <div class="sites">
+    <article>
+      <div class="laptop hil" data-img="hilalia-cover"><span>HILALIA</span></div>
+      <h3>HILALIA — Luxury fragrance house</h3>
+      <p>Brand identity and website</p>
+      <a class="btn" href="https://hashimpattani.github.io/hilalia/" target="_blank" rel="noopener">Visit live site</a>
+    </article>
+    <article>
+      <div class="laptop one" data-img="onescoope-cover"><span>ONE SCOOPE</span></div>
+      <h3>ONE SCOOPE — Sports nutrition</h3>
+      <p>E-commerce and brand experience</p>
+      <a class="btn" href="https://hashimpattani.github.io/one-scoope/" target="_blank" rel="noopener">Visit live site</a>
+    </article>
+  </div>
+</section>
+
+<section id="posters">
+  <h2>Graphic design posters</h2>
+  <div class="posters" id="grid"></div>
+</section>
+
+<section id="about">
+  <h2>About</h2>
+  <ul class="facts">
+    <li>1 year experience</li>
+    <li>2 brand projects</li>
+    <li>6 tools: Photoshop, Illustrator, Premiere Pro, After Effects, CapCut, Canva</li>
+    <li>Cherpulassery, Kerala, India</li>
+  </ul>
+  <div class="postcard" id="contact">
+    <form id="form">
+      <div>
+        <p class="kicker">About &amp; contact postcard</p>
+        <p class="hi">Hi Hashim,</p>
+        <fieldset>
+          <label><input type="radio" name="type" value="Brand identity" checked><span>Brand identity</span></label>
+          <label><input type="radio" name="type" value="Websites"><span>Websites</span></label>
+          <label><input type="radio" name="type" value="Graphic design"><span>Graphic design</span></label>
+        </fieldset>
+        <input name="name" placeholder="Your name" aria-label="Your name" required>
+        <textarea name="message" rows="4" placeholder="Tell me about your project" aria-label="Message" required></textarea>
+        <button class="btn dark">Send postcard</button>
+      </div>
+      <div class="to">
+        <div class="stamp"><span>INDIA</span></div>
+        <p><b>TO:</b><br>Muhammed Hashim P<br>Cherpulassery,<br>Kerala, India</p>
+        <a href="mailto:hashimpattani@gmail.com">hashimpattani@gmail.com</a>
+        <a href="tel:+918593091467">+91 85930 91467</a>
+        <a href="https://www.instagram.com/hashi______mm" target="_blank" rel="noopener">Instagram: @hashi______mm</a>
+        <a href="https://www.linkedin.com/in/muhammed-hashim-70833a344" target="_blank" rel="noopener">LinkedIn: Muhammed Hashim</a>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>Design &amp; development: Muhammed Hashim P. All rights reserved.</footer>
+
+<dialog id="box" aria-label="Poster viewer">
+  <img id="big" alt="">
+  <div><button data-step="-1" aria-label="Previous">‹</button><button id="close">Close</button><button data-step="1" aria-label="Next">›</button></div>
+</dialog>
+<script src="main.js"></script>
 </body>
 </html>
