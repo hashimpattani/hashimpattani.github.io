@@ -81,29 +81,37 @@ drum.addEventListener('keydown', e => {
 addEventListener('resize', draw);
 draw();
 
-/* Posters and viewer */
-const grid = $('#grid'), box = $('#box'), big = $('#big');
-let current = 0, failed = 0;
-const shown = () => $$('#grid button:not(.gone) img[src]');
+/* Poster and photo galleries with one shared viewer */
+const box = $('#box'), big = $('#big');
+let current = 0, list = [];
 function view(i) {
-  const list = shown();
   if (!list.length) return;
   current = (i + list.length) % list.length;
   big.src = list[current].src;
   big.alt = list[current].alt;
 }
-for (let n = 1; n <= 20; n++) {
-  const b = document.createElement('button');
-  const img = document.createElement('img');
-  img.alt = `Poster ${n}`;
-  b.append(img);
-  grid.append(b);
-  b.onclick = () => { if (img.src) { view(shown().indexOf(img)); box.showModal(); } };
-  findImage(`https://hashimpattani.github.io/poster-${n}`, src => img.src = src, () => {
-    b.classList.add('gone');
-    if (++failed === 20) grid.textContent = 'Posters coming soon.';
-  });
+function gallery(grid, prefix, label, total) {
+  let failed = 0;
+  for (let n = 1; n <= total; n++) {
+    const b = document.createElement('button');
+    const img = document.createElement('img');
+    img.alt = `${label} ${n}`;
+    b.append(img);
+    grid.append(b);
+    b.onclick = () => {
+      if (!img.src) return;
+      list = [...grid.querySelectorAll('img[src]')];
+      view(list.indexOf(img));
+      box.showModal();
+    };
+    findImage(prefix + n, src => img.src = src, () => {
+      b.classList.add('gone');
+      if (++failed === total) grid.textContent = `${label}s coming soon.`;
+    });
+  }
 }
+gallery($('#grid'), 'https://hashimpattani.github.io/poster-', 'Poster', 20);
+gallery($('#photoGrid'), 'https://hashimpattani.github.io/photo-', 'Photo', 6);
 $$('[data-step]').forEach(b => b.onclick = () => view(current + +b.dataset.step));
 $('#close').onclick = () => box.close();
 box.onclick = e => e.target === box && box.close();
@@ -111,6 +119,21 @@ box.onkeydown = e => {
   if (e.key === 'ArrowLeft') view(current - 1);
   if (e.key === 'ArrowRight') view(current + 1);
 };
+
+/* Videos: only one plays at a time, missing files are removed */
+const videoGrid = $('#videoGrid');
+let missing = 0;
+for (let n = 1; n <= 6; n++) {
+  const v = document.createElement('video');
+  v.controls = true;
+  v.playsInline = true;
+  v.preload = 'metadata';
+  v.setAttribute('aria-label', `Video ${n}`);
+  v.onerror = () => { v.remove(); if (++missing === 6) videoGrid.textContent = 'Videos coming soon.'; };
+  v.onplay = () => $$('video').forEach(o => o !== v && o.pause());
+  v.src = `https://hashimpattani.github.io/video-${n}.mp4#t=0.1`;
+  videoGrid.append(v);
+}
 
 /* Postcard opens the visitor's email app */
 $('#form').onsubmit = e => {

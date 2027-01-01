@@ -132,3 +132,12 @@ footer{text-align:center;color:var(--dim);font-size:13px;padding:30px 20px calc(
 .card.img{background-size:160% auto;background-position:center 22%;background-repeat:no-repeat;text-shadow:none}
 .card.img strong{display:none}
 .laptop.img{background-size:cover;background-position:center}
+
+.videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.videos video{width:100%;aspect-ratio:4/5;object-fit:contain;background:#000;border:1px solid var(--line);border-radius:10px}
+@media(max-width:1060px){
+  #menu{display:block}
+  nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);padding:8px 4vw 16px;max-height:75vh;overflow-y:auto}
+  nav.open{display:flex}
+  nav a{padding:10px 0;font-size:17px}
+}
