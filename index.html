@@ -15,7 +15,7 @@
   <a class="logo" href="#home">MUHAMMED HASHIM P</a>
   <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
   <nav id="nav">
-    <a href="#home">Home</a><a href="#work">Work</a><a href="#websites">Websites</a><a href="#posters">Posters</a><a href="#videos">Videos</a><a href="#photos">Photos</a><a href="#about">About</a><a href="#contact">Contact</a>
+    <a href="#home">Home</a><a href="#work">Work</a><a href="#branding">Branding</a><a href="#posters">Posters</a><a href="#videos">Videos</a><a href="#photos">Photos</a><a href="#websites">Websites</a><a href="#about">About</a><a href="#contact">Contact</a>
   </nav>
 </header>
 
@@ -31,21 +31,42 @@
   <a class="cue" href="#work">Scroll to explore<br>↓</a>
 </section>
 
-<section class="work" id="work">
-  <h2>Work</h2>
-  <div class="chips"><button data-go="0">HILALIA</button><button data-go="1">ONE SCOOPE</button></div>
-  <div class="drum" id="drum" tabindex="0" aria-label="Brand projects. Swipe or use arrow keys.">
-    <a class="card hil" href="https://hashimpattani.github.io/hilalia-brand.pdf" target="_blank" rel="noopener" data-img="hilalia-cover">
-      <span class="art">☾</span><strong>HILALIA</strong><small>Brand identity &amp; packaging</small><em>Open brand PDF</em>
-    </a>
-    <a class="card one" href="https://hashimpattani.github.io/onescoope-brand.pdf" target="_blank" rel="noopener" data-img="onescoope-cover">
-      <span class="art">1</span><strong>ONE SCOOPE</strong><small>Sports nutrition brand</small><em>Open brand PDF</em>
-    </a>
+<section id="work">
+  <h2>My work</h2>
+  <div class="hub">
+    <a href="#branding" data-cover="hilalia-cover"><b>Branding</b><small>2 brands</small></a>
+    <a href="#posters" data-cover="poster-1"><b>Posters</b><small>20</small></a>
+    <a href="#videos"><b>Videos</b><small>6</small></a>
+    <a href="#photos" data-cover="photo-1"><b>Photos</b><small>6</small></a>
+    <a href="#websites" data-cover="onescoope-cover"><b>Websites</b><small>2</small></a>
   </div>
-  <div class="slider"><input type="range" id="range" min="0" max="1" step="0.01" value="0" aria-label="Rotate projects"><output id="count">01 / 02</output></div>
+<div class="arrows hubnav"><button data-hub="-1" aria-label="Previous category">←</button><button data-hub="1" aria-label="Next category">→</button></div>
 </section>
 
-<section id="websites">
+<section id="branding" class="show panel" hidden>
+  <h2>Branding</h2>
+  <div class="grid" id="brandingGrid"></div>
+</section>
+
+<section id="posters" class="show panel" hidden>
+  <h2>Posters</h2>
+  <div class="grid" id="postersGrid"></div>
+  <div class="pager"></div>
+</section>
+
+<section id="videos" class="show panel" hidden>
+  <h2>Videos</h2>
+  <div class="grid" id="videosGrid"></div>
+  <div class="pager"></div>
+</section>
+
+<section id="photos" class="show panel" hidden>
+  <h2>Photos</h2>
+  <div class="grid" id="photosGrid"></div>
+  <div class="pager"></div>
+</section>
+
+<section id="websites" class="panel" hidden>
   <h2>Websites</h2>
   <div class="sites">
     <article>
@@ -61,21 +82,6 @@
       <a class="btn" href="https://hashimpattani.github.io/one-scoope/" target="_blank" rel="noopener">Visit live site</a>
     </article>
   </div>
-</section>
-
-<section id="posters">
-  <h2>Graphic design posters</h2>
-  <div class="posters" id="grid"></div>
-</section>
-
-<section id="videos">
-  <h2>Video editing</h2>
-  <div class="videos" id="videoGrid"></div>
-</section>
-
-<section id="photos">
-  <h2>Photo editing</h2>
-  <div class="posters" id="photoGrid"></div>
 </section>
 
 <section id="about">
